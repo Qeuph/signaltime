@@ -1,0 +1,21 @@
+# ─── Core ──────────────────────────────────────────────────────────────────────
+numpy>=1.24.0
+pandas>=2.0.0
+
+# ─── Market Data ───────────────────────────────────────────────────────────────
+ccxt>=4.2.0                    # Exchange connectivity (no API key needed for public OHLCV)
+
+# ─── TimesFM (Google Research Foundation Model) ────────────────────────────────
+# Choose ONE backend:
+timesfm[torch]>=1.2.0          # PyTorch backend (recommended for most setups)
+# timesfm[jax]>=1.2.0          # JAX/GPU backend (faster on TPU/GPU clusters)
+
+# ─── Hugging Face Hub (for model weights download) ─────────────────────────────
+huggingface_hub>=0.20.0
+
+# ─── Terminal UI ───────────────────────────────────────────────────────────────
+rich>=13.7.0                   # Beautiful terminal formatting & live display
+
+# ─── Utilities ─────────────────────────────────────────────────────────────────
+python-dotenv>=1.0.0           # Optional: load .env for exchange API keys
+colorama>=0.4.6                # Cross-platform ANSI colors
